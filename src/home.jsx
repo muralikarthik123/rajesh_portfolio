@@ -5,6 +5,7 @@ import Data from "./my_data";
 // Falling gold coins animation using your coin image (with transparent background).
 // Place your transparent gold coin image (e.g., gold_coin.png or gold_coin.webp)
 // inside the public/ folder of your React project.
+//dsdsds
 
 export default function GoldCoinsPortfolio({ coinCount = 20, style = {} }) {
   const [coins, setCoins] = useState([]);
